@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Google Colab
+.colab/
+
+# Raw data - DO NOT PUSH
+Data/Indian_Retail_Ecommerce_Raw_100K(1).csv
+
+# Or ignore all raw data in Data folder
+Data/raw/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Environment / secrets
+.env
+.env.*
+credentials.json
+secrets.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Power BI temporary files
+*.pbi.temp
+*.pbit.temp
+*.pbix.temp
